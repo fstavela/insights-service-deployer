@@ -39,9 +39,9 @@ deploy() {
 
   NAMESPACE=`oc project -q`
 
-  HBI_CUSTOM_IMAGE="quay.io/redhat-services-prod/insights-management-tenant/insights-host-inventory/insights-host-inventory"
-  HBI_CUSTOM_IMAGE_TAG=latest
-  HBI_CUSTOM_IMAGE_PARAMETER=""
+  HBI_CUSTOM_IMAGE="quay.io/redhat-user-workloads/insights-management-tenant/insights-host-inventory/insights-host-inventory@sha256"
+  HBI_CUSTOM_IMAGE_TAG="69c04a44991291804d260b51a17fe8177c1cfe56ca2191a01c3de56c0a6990a6"
+  HBI_CUSTOM_IMAGE_PARAMETER="-p host-inventory/IMAGE=${HBI_CUSTOM_IMAGE}"
   LOCAL_SCHEMA_FILE=""
 
   if [ -n "$1" ]; then
